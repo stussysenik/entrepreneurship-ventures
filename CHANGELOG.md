@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/stussysenik/entrepreneurship-ventures/compare/v1.0.1...v1.0.2) (2026-04-22)
+
+
+### Bug Fixes
+
+* skip empty system test suite ([459558f](https://github.com/stussysenik/entrepreneurship-ventures/commit/459558f84ccbd1111c1575c6eac5cec0149c79c0))
+
 ## [1.0.1](https://github.com/stussysenik/entrepreneurship-ventures/compare/v1.0.0...v1.0.1) (2026-04-22)
 
 

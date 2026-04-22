@@ -1,0 +1,30 @@
+# Node / Bun
+/node_modules
+
+# Ruby / Rails
+/.bundle
+/vendor/bundle
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+!/tmp/pids/
+!/tmp/pids/.keep
+!/tmp/storage/
+!/tmp/storage/.keep
+/storage/*.sqlite3
+!/storage/.keep
+
+# Generated assets
+/app/assets/builds/*
+!/app/assets/builds/.keep
+
+# Secrets and local tooling
+/.env
+/.env.*
+/.kamal/secrets
+/config/master.key
+/.shadow-cljs
+/.clj-kondo
+/.lsp
+/.vscode

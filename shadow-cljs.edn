@@ -1,0 +1,11 @@
+;; shadow-cljs configuration
+{:source-paths ["cljs-src"]
+ :dependencies [[com.pitch/uix.core "1.2.0"]
+                [com.pitch/uix.dom "1.2.0"]
+                [reagent "1.2.0"]]
+ :builds {:app {:target :browser
+                :output-dir "app/assets/builds/cljs"
+                :asset-path "/assets/builds/cljs"
+                :modules {:main {:init-fn app.core/init}}
+                :dev {:compiler-options {:optimizations :simple}}
+                :release {:compiler-options {:optimizations :advanced}}}}}

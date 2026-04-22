@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/stussysenik/entrepreneurship-ventures/compare/v1.0.0...v1.0.1) (2026-04-22)
+
+
+### Bug Fixes
+
+* disable semantic-release issue comments ([c97ac92](https://github.com/stussysenik/entrepreneurship-ventures/commit/c97ac92d0bc7967fa83efd8847a1b4c52f92e355))
+
 # 1.0.0 (2026-04-22)
 
 

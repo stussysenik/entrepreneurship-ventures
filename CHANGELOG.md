@@ -1,3 +1,10 @@
+# 1.0.0 (2026-04-22)
+
+
+### Features
+
+* bootstrap entrepreneurship ventures site ([62b07b0](https://github.com/stussysenik/entrepreneurship-ventures/commit/62b07b012df7e147bf2ed1f42e7f4d68b2e53d26))
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
